@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "description": "基于 ExcelJS 的 XLSX 结构化读取与报表导出工具",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/lalala-12138/excelUtils.git" },
+  "repository": { "type": "git", "url": "git+https://github.com/Loooosdin/excelUtils.git" },
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
